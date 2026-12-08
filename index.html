@@ -1,116 +1,155 @@
-<!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>o0o0o0o</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>kathy wu — info</title>
-    <style>
-        body {
-            font-family: Arial;
-            width: 60%;
-            font-size: 20pt;
-            line-height: 26pt;
-            /* font-style: italic; */
-            letter-spacing: 2px;
-            margin: 20px;
-            user-select: none;
-            background-color: silver;
-            background-image: url('https://kaaathy.com/work/dwell/6.jpg');
-            background-size: cover;
-            background-attachment: fixed;
-
-            background-blend-mode: multiply;
-            overflow: hidden;
-            height: 100%;
-
-        }
-
-
-
-
-        #highlight {
-            color: chartreuse;
-            background-color: indigo;
-            padding: 4px 0px;
-
-        }
-
-        .nav a {
-            margin-right: 20px;
-            margin-bottom: 5px;
-            color: indigo;
-            text-decoration: none;
-            font-size: 10pt;
-            letter-spacing: 1px;
-        }
-
-        .nav a:active {
-            background: yellow;
-
-        }
-
-
-        .link {
-            padding: 4px;
-            background: chartreuse;
-        }
-
-        #surprise {
-            position: fixed;
-            bottom: 20px;
-            left: 20px;
-            color: chartreuse;
-            font-weight: bold;
-        }
-
-        @media screen and (max-width: 600px) {
-            body {
-
-                width: 90%;
-            }
-
-
-
-            .nav {
-                display: flex;
-                flex-flow: column nowrap;
-
-            }
-
-
-
-
-        }
-    </style>
 </head>
 
 <body>
-    <div>
-        <p>
-            <span id="highlight">kathy wu is an artist, designer, poet, and educator working across language,
-                computation, books, fiber. They live in Providence, RI.
-            </span>
-        </p>
 
-        <!--            <p class="caption"> 
-a lightweight explainer. for a more involved, buttoned up professional website, go to <a href='https://kaaathy.com'>kaaathy.com</a>.
-          This site has no tracking or analytics. 
-      </p> -->
 
-        <div class="nav">
-            <a href="https://kaaathy.com" target="_blank"><span class="link"> 𖦹 portfolio</span></a>
-            <a href=" https://pixelflower.substack.com/" target="_blank"><span class="link"> 𖦹 substack</span></a>
-            <a href="https://kaaathy.com/not-a-press" target="_blank"><span class="link"> 𖦹 not-a-press</span></a>
-        </div>
-        <a href="https://www.youtube.com/watch?v=u5GlT5TyG3s" id="surprise" target="_blank"> 𓆦 </a>
-    </div>
+    <section>
+        <nav>
+            <span class="link"> + <a href="https://kaaathy.com" target="_blank">portfolio</a></span>
+            <span class="link"> + <a href=" https://pixelflower.substack.com/" target="_blank">substack</a></span>
+            <span class="link"> + <a href="https://kaaathy.com/not-a-press" target="_blank">
+                    not-a-press</a></span>
+        </nav>
+        <h1><span style="color:lightskyblue; font-size:28px; font-weight: 100;">𖦹 </span>kathy
+            wu is an artist,
+            designer, poet, and
+            educator working
+            across language,
+            computation, books, fiber. They live in Providence, RI.
+        </h1>
+        a lightweight explainer site. for a more involved, buttoned up professional website, go to <a
+            href='https://kaaathy.com'>kaaathy.com</a>.
+        <br><br>
+        This site has no tracking or analytics and uses the playhtml library so that everyone can move rocks in
+        realtime.
+    </section>
+
+    <img can-move id="rock1" src="rocks/rock1.png" alt="" />
+    <img can-move id="rock2" src="rocks/rock2.png" alt="" />
+    <img can-move id="rock3" src="rocks/rock3.png" alt="" />
+    <img can-move id="rock4" src="rocks/rock4.png" alt="" />
+    <img can-move id="rock5" src="rocks/rock5.png" alt="" />
+    <img can-move id="rock6" src="rocks/rock6.png" alt="" />
+    <img can-move id="rock7" src="rocks/rock7.png" alt="" />
+
+    <a href="https://www.youtube.com/watch?v=u5GlT5TyG3s" id="surprise" target="_blank"> 𓆦 </a>
+
 </body>
+
+<style>
+    @font-face {
+        font-family: 'HB-Lossy';
+        src: url('HB-Lossy.otf');
+    }
+
+    html {
+        background-color: rgb(41, 35, 35);
+        width: 100%;
+        height: 100%;
+        overflow: none;
+        user-select: none;
+        cursor: default !important;
+    }
+
+    img {
+        width: 100px;
+        user-select: none;
+        z-index: 0;
+        position: relative;
+    }
+
+    h1,
+    body {
+        font-family: 'hb-lossy', 'courier', monospace;
+        letter-spacing: 1px;
+        font-size: 11px;
+
+    }
+
+    body {
+        margin: 0px 30px;
+        line-height: 18px;
+        color: seashell;
+
+    }
+
+    section {
+        width: 500px;
+        display: block;
+        position: absolute;
+        bottom: 30px;
+    }
+
+    h1 {
+        font-size: 20px;
+        color: seashell;
+        opacity: 0.8;
+        line-height: 30px;
+        -webkit-text-stroke: 1px darkslategrey;
+        paint-order: stroke fill;
+
+    }
+
+
+    h1,
+    nav {
+        margin-bottom: 20px;
+    }
+
+    a {
+        color: lightskyblue;
+        transition: 1s all ease;
+        text-decoration: 1px dotted underline;
+    }
+
+    a:hover {
+        color: white;
+    }
+
+    .link {
+        padding-right: 10px;
+    }
+
+    #surprise {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        color: burlywood;
+        opacity: 0.5;
+        text-decoration: none;
+
+    }
+</style>
+
+<script type="module">
+    import {playhtml} from "https://unpkg.com/playhtml";
+    playhtml.init({cursors: {enabled: true}});
+</script>
+<script>
+    let rocks = document.images;
+    let on = 0.8;
+
+    // Z INDEX THING WHICH WORKS KIND OF GLITCHY
+    for (let i = 0; i < rocks.length; i++) {
+        rocks[i].addEventListener('mousedown', e => {
+            rocksBack(i);
+            rocks[i].style.zIndex = rocks.length;
+        });
+    }
+    function rocksBack(j) {
+        for (let i = 0; i < rocks.length; i++) {
+            if (i != j && rocks[i].style.zIndex != 0) {
+                rocks[i].style.zIndex = rocks[i].style.zIndex - 1;
+            }
+        }
+    }
+
+</script>
+
 
 </html>
