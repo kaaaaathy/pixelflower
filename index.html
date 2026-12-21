@@ -9,9 +9,11 @@
     <section>
         <nav>
             <span class="link"> + <a href="https://kaaathy.com" target="_blank">portfolio</a></span>
+            <span class="link"> + <a href=" https://wendyssubway.com/publishing/titles/she-will-last-as-long-as-stones"
+                    target="_blank">book</a></span>
             <span class="link"> + <a href=" https://pixelflower.substack.com/" target="_blank">substack</a></span>
-            <span class="link"> + <a href="https://kaaathy.com/not-a-press" target="_blank">
-                    not-a-press</a></span>
+            <span class="link"> + <a href="mailto:kaaathywu@gmail.com" target="_blank">email</a></span>
+
         </nav>
         <h1><span style="color:lightskyblue; font-size:28px; font-weight: 100;">𖦹 </span>kathy
             wu is an artist,
@@ -23,8 +25,15 @@
         a lightweight explainer site. for a more involved, buttoned up professional website, go to <a
             href='https://kaaathy.com'>kaaathy.com</a>.
         <br><br>
-        This site has no tracking or analytics and uses the playhtml library so that everyone can move rocks in
+        this site has no tracking or analytics and uses the playhtml library so that everyone can move rocks in
         realtime.
+        <br><br>
+
+        upcoming + recent happenings →
+        <br>
+        <ul><span class='date'>jan – may '27</span>show at center for book arts, nyc</ul>
+        <ul><span class='date'>jan – feb</span> teaching at university of arizona poetry center</ul>
+        <ul><span class='date'>mar</span> awp in chicago</ul>
     </section>
 
     <img can-move id="rock1" src="rocks/rock1.png" alt="" />
@@ -45,7 +54,7 @@
     }
 
     html {
-        background-color: rgb(41, 35, 35);
+        background-color: #292323;
         width: 100%;
         height: 100%;
         overflow: none;
@@ -61,30 +70,49 @@
     }
 
     h1,
-    body {
+    a,
+    ul {
         font-family: 'hb-lossy', 'courier', monospace;
         letter-spacing: 1px;
-        font-size: 11px;
+    }
+
+    .date {
+        font-family: 'arial', sans-serif;
+        letter-spacing: 1.5px;
+        font-size: 8px;
+        padding-right: 10px;
+        color: rgb(160, 160, 160);
+        border-radius: 10px;
+        text-transform: uppercase;
+    }
+
+    ul {
+        margin-left: 0px;
+        border-left: 1px dotted gray;
+        padding-left: 10px;
     }
 
     body {
         margin: 0px 30px;
         line-height: 18px;
+        font-family: 'arial', sans-serif;
+        letter-spacing: 1.5px;
+        font-size: 11px;
         color: seashell;
     }
 
     section {
-        width: 550px;
+        width: 450px;
         display: block;
         position: absolute;
         bottom: 30px;
     }
 
     h1 {
-        font-size: 20px;
+        font-size: 18px;
         color: seashell;
         opacity: 0.8;
-        line-height: 30px;
+        line-height: 28px;
         -webkit-text-stroke: 1px darkslategrey;
         paint-order: stroke fill;
     }
