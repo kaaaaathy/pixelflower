@@ -7,6 +7,7 @@
 
 <body>
     <section>
+
         <nav>
             <span class="link"> + <a href="https://kaaathy.com" target="_blank">portfolio</a></span>
             <span class="link"> + <a href=" https://wendyssubway.com/publishing/titles/she-will-last-as-long-as-stones"
@@ -16,25 +17,34 @@
 
         </nav>
         <h1><span style="color:lightskyblue; font-size:28px; font-weight: 100;">𖦹 </span>kathy
-            wu is an artist,
-            designer, poet, and
-            educator working
-            across language,
-            computation, books, fiber. They live in Providence, RI.
+            wu is a poet, artist, designer, and educator based in <a
+                href="https://native-land.ca/place?center=-71.41099,41.823098&placename=Providence,%20Rhode%20Island,%20United%20States"
+                target="_blank">Providence, RI</a>.
+            They work across (<span class="blank">------------------</span>)<br>
+            (<span class="blank">-----------</span>) and also (<span class="blank">-------</span>).
         </h1>
-        a lightweight explainer site. for a more involved, buttoned up professional website, go to <a
-            href='https://kaaathy.com'>kaaathy.com</a>.
-        <br><br>
-        this site has no tracking or analytics and uses the playhtml library so that everyone can move rocks in
-        realtime.
-        <br><br>
 
+        this site has no tracking / analytics. <br>
+        it uses playhtml so that everyone can move rocks in
+        real time. <br>
+        the rocks are from Arizona, Chile, Massachusetts, and other places.<br>
+        for a more buttoned up portfolio site, go to <a href='https://kaaathy.com'>kaaathy.com</a>.
+        <br><br>
         upcoming + recent happenings →
         <br>
-        <ul><span class='date'>jan – may '27</span>show at center for book arts, nyc</ul>
-        <ul><span class='date'>jan – feb</span> teaching at university of arizona poetry center</ul>
+        <ul><span class='date'>jan – may '27</span>show at <a href='https://centerforbookarts.org/'
+                target="_blank">center for book arts</a>, nyc</ul>
+        <ul><span class='date'>jan – feb</span> teaching at <a href='https://poetry.arizona.edu/calendar/chromapoetics'
+                target="_blank">university of arizona poetry center</a></ul>
         <ul><span class='date'>mar</span> awp in chicago</ul>
     </section>
+    <p can-move id="word1">stones</p>
+    <p can-move id="word2">language</p>
+    <p can-move id="word3">code</p>
+    <p can-move id="word4">fiber</p>
+    <p can-move id="word5">punctuation</p>
+    <p can-move id="word6">images</p>
+    <p can-move id="word7">zines</p>
 
     <img can-move id="rock1" src="rocks/rock1.png" alt="" />
     <img can-move id="rock2" src="rocks/rock2.png" alt="" />
@@ -69,12 +79,32 @@
         position: relative;
     }
 
+    .blank {
+        color: transparent;
+    }
+
+
     h1,
     a,
     ul {
         font-family: 'hb-lossy', 'courier', monospace;
-        letter-spacing: 1px;
     }
+
+    p {
+        position: absolute;
+        font-size: 20px;
+        z-index: 100;
+        font-family: cursive;
+        padding: 10px;
+        letter-spacing: 2px;
+        color: darkkhaki;
+        -webkit-text-stroke: 4px #292323;
+        paint-order: stroke fill;
+
+
+
+    }
+
 
     .date {
         font-family: 'arial', sans-serif;
@@ -102,7 +132,7 @@
     }
 
     section {
-        width: 450px;
+        width: 500px;
         display: block;
         position: absolute;
         bottom: 30px;
@@ -113,13 +143,22 @@
         color: seashell;
         opacity: 0.8;
         line-height: 28px;
-        -webkit-text-stroke: 1px darkslategrey;
-        paint-order: stroke fill;
     }
 
-    h1,
-    nav {
-        margin-bottom: 20px;
+    h1 a,
+    ul a {
+        color: seashell;
+        text-decoration: none;
+        cursor: help;
+    }
+
+    h1 a:hover,
+    ul a:hover {
+        color: lightskyblue;
+    }
+
+    h1 {
+        margin: 20px 0px 40px 0px;
     }
 
     a {
@@ -140,7 +179,7 @@
         position: fixed;
         bottom: 30px;
         right: 30px;
-        color: burlywood;
+        color: darkkhaki;
         opacity: 0.5;
         text-decoration: none;
 
@@ -152,8 +191,10 @@
     #rock4,
     #rock5,
     #rock6,
-    #rock7 {
+    #rock7,
+    p {
         top: 80%;
+        right: 10%;
     }
 
     @media only screen and (max-width: 800px) {
@@ -172,9 +213,15 @@
     import { playhtml } from "https://unpkg.com/playhtml";
     playhtml.init({ cursors: { enabled: true } });
 </script>
+
 <script>
     let rocks = document.images;
-    let on = 0.8;
+    let words = document.querySelectorAll('p');
+
+    words.forEach(word => {
+        let r = Math.floor(Math.random() * 10) - 5;
+        word.style.setProperty('rotate', r + 'deg');
+    });
 
     // Z INDEX THING WHICH WORKS KIND OF GLITCHY
     for (let i = 0; i < rocks.length; i++) {
