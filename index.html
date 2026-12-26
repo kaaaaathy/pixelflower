@@ -3,6 +3,179 @@
 <head>
     <title>o0o0o0o</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @font-face {
+            font-family: 'HB-Lossy';
+            src: url('HB-Lossy.otf');
+        }
+
+        html {
+            background: #292323;
+            width: 100%;
+            height: 100%;
+            overflow: none;
+            user-select: none;
+            cursor: default !important;
+
+        }
+
+        #cover {
+            transition: 2s opacity ease 0.5s;
+            background: #121010;
+            opacity: 1;
+            width: 100%;
+            height: 100%;
+            z-index: 999;
+            position: absolute;
+            pointer-events: none;
+            top: 0;
+            left: 0;
+        }
+
+        body {
+            margin: 0px 30px;
+            line-height: 18px;
+            font-family: 'arial', sans-serif;
+            letter-spacing: 1.5px;
+            font-size: 11.5px;
+            color: seashell;
+
+        }
+
+
+        img {
+            width: 100px;
+            user-select: none;
+            z-index: 0;
+            position: relative;
+        }
+
+        .blank {
+            color: transparent;
+        }
+
+
+        h1,
+        a,
+        ul {
+            font-family: 'hb-lossy', 'courier', monospace;
+        }
+
+        p {
+            position: absolute;
+            font-size: 20px;
+            z-index: 100;
+            font-family: 'arial', sans-serif;
+            padding: 10px;
+            letter-spacing: 2px;
+            color: darkkhaki;
+            -webkit-text-stroke: 4px #292323;
+            paint-order: stroke fill;
+        }
+
+
+        #note {
+            margin-bottom: 30px;
+            width: 90%;
+        }
+
+        .date {
+            font-family: 'arial', sans-serif;
+            letter-spacing: 1.5px;
+            font-size: 8px;
+            padding-right: 10px;
+            color: rgb(160, 160, 160);
+            border-radius: 10px;
+            text-transform: uppercase;
+        }
+
+        ul {
+            margin-left: 0px;
+            border-left: 1px dotted gray;
+            padding-left: 10px;
+        }
+
+
+
+        section {
+            width: 500px;
+            display: block;
+            position: absolute;
+            bottom: 30px;
+
+        }
+
+        h1 {
+            font-size: 18px;
+            color: seashell;
+            opacity: 0.8;
+            line-height: 28px;
+        }
+
+        h1 a,
+        ul a {
+            color: seashell;
+            cursor: help;
+        }
+
+        h1 a:hover,
+        ul a:hover {
+            color: lightskyblue;
+        }
+
+        h1 {
+            margin: 20px 0px 40px 0px;
+        }
+
+        a {
+            color: lightskyblue;
+            transition: 1s color ease;
+            text-decoration: 1px dotted underline;
+        }
+
+        a:hover {
+            color: white;
+        }
+
+        .link {
+            padding-right: 10px;
+        }
+
+        #surprise {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            color: darkkhaki;
+            opacity: 0.5;
+            text-decoration: none;
+
+        }
+
+        #rock2,
+        #rock1,
+        #rock3,
+        #rock4,
+        #rock5,
+        #rock6,
+        #rock7,
+        p {
+            top: 80%;
+            right: 10%;
+        }
+
+        @media only screen and (max-width: 800px) {
+
+            section {
+                width: 90%;
+            }
+
+            body {
+                margin: 0px 15px;
+            }
+        }
+    </style>
+
+
 </head>
 
 <body>
@@ -56,177 +229,6 @@
     <a href="https://www.youtube.com/watch?v=u5GlT5TyG3s" id="surprise" target="_blank"> 𓆦 </a>
     <div id="cover"></div>
 </body>
-<style>
-    @font-face {
-        font-family: 'HB-Lossy';
-        src: url('HB-Lossy.otf');
-    }
-
-    html {
-        background: #292323;
-        width: 100%;
-        height: 100%;
-        overflow: none;
-        user-select: none;
-        cursor: default !important;
-
-    }
-
-    #cover {
-        transition: 2s opacity ease 0.5s;
-        background: #121010;
-        opacity: 1;
-        width: 100%;
-        height: 100%;
-        z-index: 999;
-        position: absolute;
-        pointer-events: none;
-        top: 0;
-        left: 0;
-    }
-
-    body {
-        margin: 0px 30px;
-        line-height: 18px;
-        font-family: 'arial', sans-serif;
-        letter-spacing: 1.5px;
-        font-size: 11.5px;
-        color: seashell;
-
-    }
-
-
-    img {
-        width: 100px;
-        user-select: none;
-        z-index: 0;
-        position: relative;
-    }
-
-    .blank {
-        color: transparent;
-    }
-
-
-    h1,
-    a,
-    ul {
-        font-family: 'hb-lossy', 'courier', monospace;
-    }
-
-    p {
-        position: absolute;
-        font-size: 20px;
-        z-index: 100;
-        font-family: 'arial', sans-serif;
-        padding: 10px;
-        letter-spacing: 2px;
-        color: darkkhaki;
-        -webkit-text-stroke: 4px #292323;
-        paint-order: stroke fill;
-    }
-
-
-    #note {
-        margin-bottom: 30px;
-        width: 90%;
-    }
-
-    .date {
-        font-family: 'arial', sans-serif;
-        letter-spacing: 1.5px;
-        font-size: 8px;
-        padding-right: 10px;
-        color: rgb(160, 160, 160);
-        border-radius: 10px;
-        text-transform: uppercase;
-    }
-
-    ul {
-        margin-left: 0px;
-        border-left: 1px dotted gray;
-        padding-left: 10px;
-    }
-
-
-
-    section {
-        width: 500px;
-        display: block;
-        position: absolute;
-        bottom: 30px;
-
-    }
-
-    h1 {
-        font-size: 18px;
-        color: seashell;
-        opacity: 0.8;
-        line-height: 28px;
-    }
-
-    h1 a,
-    ul a {
-        color: seashell;
-        cursor: help;
-    }
-
-    h1 a:hover,
-    ul a:hover {
-        color: lightskyblue;
-    }
-
-    h1 {
-        margin: 20px 0px 40px 0px;
-    }
-
-    a {
-        color: lightskyblue;
-        transition: 1s color ease;
-        text-decoration: 1px dotted underline;
-    }
-
-    a:hover {
-        color: white;
-    }
-
-    .link {
-        padding-right: 10px;
-    }
-
-    #surprise {
-        position: fixed;
-        bottom: 30px;
-        right: 30px;
-        color: darkkhaki;
-        opacity: 0.5;
-        text-decoration: none;
-
-    }
-
-    #rock2,
-    #rock1,
-    #rock3,
-    #rock4,
-    #rock5,
-    #rock6,
-    #rock7,
-    p {
-        top: 80%;
-        right: 10%;
-    }
-
-    @media only screen and (max-width: 800px) {
-
-        section {
-            width: 90%;
-        }
-
-        body {
-            margin: 0px 15px;
-        }
-    }
-</style>
 
 <script type="module">
     import { playhtml } from "https://unpkg.com/playhtml";
