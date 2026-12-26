@@ -19,7 +19,7 @@
         <h1><span style="color:lightskyblue; font-size:28px; font-weight: 100;">𖦹 </span>kathy
             wu is a poet, artist, designer, and educator based in <a
                 href="https://native-land.ca/place?center=-71.41099,41.823098&placename=Providence,%20Rhode%20Island,%20United%20States"
-                target="_blank">Providence, RI</a>.
+                target="_blank">Providence</a>.
             They work across (<span class="blank">------------------</span>)<br>
             (<span class="blank">-----------</span>) and also (<span class="blank">-------</span>).
         </h1>
@@ -40,7 +40,7 @@
     <p can-move id="word1">stones</p>
     <p can-move id="word2">language</p>
     <p can-move id="word3">code</p>
-    <p can-move id="word4">fiber</p>
+    <p can-move id="word4">textile</p>
     <p can-move id="word5">punctuation</p>
     <p can-move id="word6">images</p>
     <p can-move id="word7">zines</p>
@@ -63,13 +63,27 @@
     }
 
     html {
-        background-color: #292323;
+        background: #121010;
         width: 100%;
         height: 100%;
         overflow: none;
         user-select: none;
         cursor: default !important;
+        transition: 1s background ease 1s;
+
     }
+
+    body {
+        margin: 0px 30px;
+        line-height: 18px;
+        font-family: 'arial', sans-serif;
+        letter-spacing: 1.5px;
+        font-size: 11.5px;
+        color: seashell;
+        transition: 2s opacity ease 0.5s;
+        opacity: 0;
+    }
+
 
     img {
         width: 100px;
@@ -126,20 +140,14 @@
         padding-left: 10px;
     }
 
-    body {
-        margin: 0px 30px;
-        line-height: 18px;
-        font-family: 'arial', sans-serif;
-        letter-spacing: 1.5px;
-        font-size: 11.5px;
-        color: seashell;
-    }
+
 
     section {
         width: 500px;
         display: block;
         position: absolute;
         bottom: 30px;
+
     }
 
     h1 {
@@ -166,7 +174,7 @@
 
     a {
         color: lightskyblue;
-        transition: color 1s ease;
+        transition: 1s color ease;
         text-decoration: 1px dotted underline;
     }
 
@@ -220,6 +228,10 @@
 <script>
     let rocks = document.images;
     let words = document.querySelectorAll('p');
+    document.addEventListener('DOMContentLoaded', () => {
+        document.body.style.opacity = 1;
+        document.documentElement.style.background = "#292323";
+    })
 
     words.forEach(word => {
         let r = Math.floor(Math.random() * 10) - 5;
