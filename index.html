@@ -19,9 +19,10 @@
 
         }
 
-        #cover {
+        #proverbial-curtain {
             transition: 2s opacity ease 0.5s;
             background: #121010;
+            filter: blur(20px);
             opacity: 1;
             width: 100%;
             height: 100%;
@@ -44,7 +45,7 @@
 
 
         img {
-            width: 100px;
+            width: 80px;
             user-select: none;
             z-index: 0;
             position: relative;
@@ -68,15 +69,21 @@
             font-family: 'arial', sans-serif;
             padding: 10px;
             letter-spacing: 2px;
-            color: darkkhaki;
+            color: tan;
             -webkit-text-stroke: 4px #292323;
             paint-order: stroke fill;
         }
 
 
-        #note {
+        #website-note {
             margin-bottom: 30px;
             width: 90%;
+        }
+
+        #swirly-icon {
+            color: lightskyblue;
+            font-size: 28px;
+            font-weight: 100;
         }
 
         .date {
@@ -145,7 +152,7 @@
             position: fixed;
             bottom: 30px;
             right: 30px;
-            color: darkkhaki;
+            color: tan;
             opacity: 0.5;
             text-decoration: none;
 
@@ -157,10 +164,18 @@
         #rock4,
         #rock5,
         #rock6,
-        #rock7,
         p {
             top: 80%;
             right: 10%;
+        }
+
+        #rock6 {
+            width: 150px;
+        }
+
+        #rock4,
+        #rock5 {
+            width: 120px;
         }
 
         @media only screen and (max-width: 800px) {
@@ -189,18 +204,18 @@
             <span class="link"> + <a href="mailto:kaaathywu@gmail.com" target="_blank">email</a></span>
 
         </nav>
-        <h1><span style="color:lightskyblue; font-size:28px; font-weight: 100;">𖦹 </span>kathy
+        <h1><span id="swirly-icon">𖦹 </span>kathy
             wu is a poet, artist, designer, and educator based in <a
                 href="https://native-land.ca/place?center=-71.41099,41.823098&placename=Providence,%20Rhode%20Island,%20United%20States"
                 target="_blank">Providence</a>.
-            They work across (<span class="blank">------------------</span>)<br>
-            (<span class="blank">-----------</span>) and also (<span class="blank">-------</span>).
+            <br>They work across (<span class="blank">stones+punctuation</span>)<br>
+            (<span class="blank">textiles+code</span>) and also (<span class="blank">bookarts</span>).
         </h1>
 
-        <div id="note">this site has no tracking / analytics.
+        <div id="website-note">this site has no tracking / analytics.
             it uses playhtml so that everyone can move rocks in
             real time.<br>
-            the rocks are from Arizona, Chile, Massachusetts, and other places.
+            the rocks are from Arizona, Rhode Island, Ireland, and Chile.
             for a more buttoned up portfolio site, go to <a href='https://kaaathy.com'>kaaathy.com</a>.</div>
         upcoming + recent happenings →
         <br>
@@ -210,24 +225,30 @@
                 target="_blank">university of arizona poetry center</a></ul>
         <ul><span class='date'>mar</span> awp in chicago</ul>
     </section>
-    <p can-move id="word1">stones</p>
-    <p can-move id="word2">language</p>
-    <p can-move id="word3">code</p>
-    <p can-move id="word4">textile</p>
-    <p can-move id="word5">punctuation</p>
-    <p can-move id="word6">images</p>
-    <p can-move id="word7">zines</p>
-
-    <img can-move id="rock1" src="rocks/rock1.png" alt="" />
-    <img can-move id="rock2" src="rocks/rock2.png" alt="" />
-    <img can-move id="rock3" src="rocks/rock3.png" alt="" />
-    <img can-move id="rock4" src="rocks/rock4.png" alt="" />
-    <img can-move id="rock5" src="rocks/rock5.png" alt="" />
-    <img can-move id="rock6" src="rocks/rock6.png" alt="" />
-    <img can-move id="rock7" src="rocks/rock7.png" alt="" />
+    <div id="moveable-text">
+        <p can-move id="word1">stones</p>
+        <p can-move id="word2">language</p>
+        <p can-move id="word3">code</p>
+        <p can-move id="word4">textile</p>
+        <p can-move id="word5">punctuation</p>
+        <p can-move id="word6">images</p>
+        <p can-move id="word7">books</p>
+    </div>
+    <img can-move id="rock1" src="rocks/rock1.png"
+        alt="a reddish brown, rough-to-the-touch stone from sedona, arizona. i was there in januaray 2025, i think, with my sister." />
+    <img can-move id="rock2" src="rocks/rock2.png"
+        alt="a very ordinary looking, gray and lumpy rock i pulled from the parking lot of a tour of a copper mine in sewell, el teniente in chile." />
+    <img can-move id="rock3" src="rocks/rock3.png"
+        alt="a pretty smallish stone which is flat to the touch - the perfect dimension for skipping stone, maybe, not that i'm any good at skipping. it is gray with a white line of quartz cutting through the top of it." />
+    <img can-move id="rock4" src="rocks/rock4.png"
+        alt="a smooth, darker gray, not-quite-slate colored round pebble. its edges are eroded very smooth from the atlantic ocean on the Rhode Island southern side." />
+    <img can-move id="rock5" src="rocks/rock5.png"
+        alt="potato shaped and potato colored tan stone. i think this one was from a southern rhode island beach. it is very smooth with a slight point." />
+    <img can-move id="rock6" src="rocks/rock6.png"
+        alt="a special three-color stone from a loved one, brought to me from ireland. it's almost a purplish brown color on one half, then on the other half - the color is almost cut on a diagonal - its more of a light gray. the very tip of the oval shape is a quartzy white." />
 
     <a href="https://www.youtube.com/watch?v=u5GlT5TyG3s" id="surprise" target="_blank"> 𓆦 </a>
-    <div id="cover"></div>
+    <div id="proverbial-curtain"></div>
 </body>
 
 <script type="module">
@@ -238,9 +259,9 @@
 <script>
     let rocks = document.images;
     let words = document.querySelectorAll('p');
-    let cover = document.getElementById('cover');
+    let curtain = document.getElementById('proverbial-curtain');
     document.addEventListener('DOMContentLoaded', () => {
-        cover.style.opacity = 0;
+        curtain.style.opacity = 0;
     })
 
     words.forEach(word => {
