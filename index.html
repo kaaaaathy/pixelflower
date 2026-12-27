@@ -55,6 +55,16 @@
             color: transparent;
         }
 
+        .blank::before {
+            content: "(";
+            color: seashell;
+        }
+
+        .blank::after {
+            content: ")";
+            color: seashell;
+
+        }
 
         h1,
         a,
@@ -191,6 +201,20 @@
             #proverbial-curtain {
                 filter: none;
             }
+
+            p {
+                display: none;
+            }
+
+            .blank {
+                color: seashell;
+            }
+
+            .blank::before,
+            .blank::after {
+                content: none;
+            }
+        }
     </style>
 
 
@@ -210,22 +234,22 @@
         <h1><span id="swirly-icon">𖦹 </span>kathy
             wu is a poet, artist, designer, and educator based in <a
                 href="https://native-land.ca/place?center=-71.41099,41.823098&placename=Providence,%20Rhode%20Island,%20United%20States"
-                target="_blank">Providence</a>.
-            <br>They work across (<span class="blank">stones+punctuation</span>)<br>
-            (<span class="blank">textiles+code</span>) and also (<span class="blank">bookarts</span>).
+                target="_blank">Providence RI</a> working across <span class="blank">language, code,</span>
+            <span class="blank">textile, maps,</span> and also <span class="blank">book arts</span>.
         </h1>
 
         <div id="website-note">this site has no tracking / analytics.
             it uses playhtml so that everyone can move rocks in
             real time.<br>
             the rocks are from Arizona, Rhode Island, Ireland, and Chile.
-            for a more buttoned up portfolio site, go to <a href='https://kaaathy.com'>kaaathy.com</a>.</div>
+            for a more buttoned up portfolio site, go to <a href="https://kaaathy.com" target="_blank">kaaathy.com</a>.
+        </div>
         upcoming + recent happenings →
         <br>
         <ul><span class='date'>jan – may '27</span>show at <a href='https://centerforbookarts.org/'
                 target="_blank">center for book arts</a>, nyc</ul>
         <ul><span class='date'>jan – feb</span> teaching at <a href='https://poetry.arizona.edu/calendar/chromapoetics'
-                target="_blank">university of arizona poetry center</a></ul>
+                target="_blank">u of a poetry center</a>, tucson</ul>
         <ul><span class='date'>mar</span> awp in chicago</ul>
     </section>
     <div id="moveable-text">
